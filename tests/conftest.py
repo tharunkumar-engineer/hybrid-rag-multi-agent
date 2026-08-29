@@ -3,6 +3,7 @@
 import pytest
 import os
 from unittest.mock import MagicMock
+from fastapi.testclient import TestClient
 
 # Import necessary components from your application
 from src.backend import create_app
@@ -33,10 +34,10 @@ def setup_test_env_vars():
     yield
     
     # Clean up environment variables after tests
-    del os.environ['GEMINI_API_KEY']
-    del os.environ['PINECONE_API_KEY']
-    del os.environ['PINECONE_INDEX']
-    del os.environ['FLASK_ENV']
+    os.environ.pop('GEMINI_API_KEY', None)
+    os.environ.pop('PINECONE_API_KEY', None)
+    os.environ.pop('PINECONE_INDEX', None)
+    os.environ.pop('FLASK_ENV', None)
 
 @pytest.fixture(scope='function')
 def app_client(mocker):
@@ -64,16 +65,16 @@ def app_client(mocker):
     
     # Patch the initialization of ChatbotAgent in __init__.py directly
     # This ensures that `app.chatbot_agent` gets our mock.
-    mocker.patch('src.backend.__init__.ChatbotAgent', return_value=mock_chatbot_agent)
+
 
     app = create_app()
-    app.config['TESTING'] = True
+    
     
     # Explicitly assign the mock to the app context if needed (though patching should handle it)
     app.chatbot_agent = mock_chatbot_agent 
 
-    with app.test_client() as client:
-        yield client, mock_chatbot_agent
+    client = TestClient(app)
+    yield client, mock_chatbot_agent, app
 
 @pytest.fixture
 def mock_chatbot_agent_instance(mocker):
@@ -84,15 +85,11 @@ def mock_chatbot_agent_instance(mocker):
     rather than mocking the agent itself.
     """
     # Mock external library components that ChatbotAgent depends on
-    mocker.patch('pinecone.Pinecone')
-    mocker.patch('google.generativeai.configure')
-    mocker.patch('google.generativeai.GenerativeModel')
-    mocker.patch('langchain_google_genai.GoogleGenerativeAIEmbeddings')
-    mocker.patch('langchain_pinecone.PineconeVectorStore')
-    mocker.patch('langchain_community.document_loaders.PyPDFLoader')
-    mocker.patch('langchain.text_splitter.RecursiveCharacterTextSplitter')
-    mocker.patch('langchain.prompts.ChatPromptTemplate')
-
+    mocker.patch('src.backend.agents.rag_agent.Pinecone')
+    mocker.patch('src.backend.agents.rag_agent.genai.configure')
+    mocker.patch('src.backend.agents.rag_agent.genai.GenerativeModel')
+    mocker.patch('src.backend.agents.rag_agent.GoogleGenerativeAIEmbeddings')
+    mocker.patch('src.backend.agents.rag_agent.PineconeVectorStore')
     # Ensure environment variables are set for the agent's __init__ to pass Config validation
     os.environ['GEMINI_API_KEY'] = 'test_gemini_key'
     os.environ['PINECONE_API_KEY'] = 'test_pinecone_key'

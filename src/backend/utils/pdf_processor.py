@@ -73,7 +73,7 @@ class PDFProcessor:
             print(f"DEBUG PDFProcessor: genai.configure() successful")
             
             print(f"DEBUG PDFProcessor: About to create GenerativeModel...")
-            self.model = genai.GenerativeModel('gemini-1.5-flash')
+            self.model = genai.GenerativeModel('gemini-3.6-flash')
             print(f"DEBUG PDFProcessor: GenerativeModel created successfully")
             
             # Schema storage

@@ -20,7 +20,7 @@ class CombinerAgent:
             gemini_api_key (str): Google Gemini API key
         """
         self.llm = ChatGoogleGenerativeAI(
-            model="gemini-1.5-flash",
+            model="gemini-3.6-flash",
             google_api_key=gemini_api_key,
             temperature=0.3  # Slightly higher for more creative combinations
         )

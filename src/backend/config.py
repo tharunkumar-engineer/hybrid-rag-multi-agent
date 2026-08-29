@@ -39,7 +39,7 @@ class Config:
         self.PINECONE_INDEX_NAME = os.getenv("PINECONE_INDEX", "pdf-assistant-index")
         self.PINECONE_CLOUD = os.getenv("PINECONE_CLOUD", "aws")
         self.PINECONE_REGION = os.getenv("PINECONE_REGION", "us-east-1")
-        self.PINECONE_DIMENSION = 768
+        self.PINECONE_DIMENSION = 1024
         
         # Google AI configuration - ADDED validation
         self.GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")

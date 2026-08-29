@@ -172,7 +172,7 @@ The application uses environment variables for configuration. These are typicall
 -   `GEMINI_API_KEY`: Your Google Gemini API key.
 -   `PINECONE_API_KEY`: Your Pinecone API key.
 -   `PINECONE_INDEX_NAME`: The name of your Pinecone index.
--   `PINECONE_DIMENSION`: The dimension of vectors for Pinecone (e.g., 768 for `models/embedding-001`).
+-   `PINECONE_DIMENSION`: The dimension of vectors for Pinecone (e.g., 1024 for `models/gemini-embedding-001`).
 -   `PINECONE_CLOUD`: The cloud provider for your Pinecone index (e.g., `aws`).
 -   `PINECONE_REGION`: The region of your Pinecone index (e.g., `us-east-1`).
 -   `DATABASE_URL`: Connection string for your MySQL database (e.g., `mysql+mysqlconnector://user:password@host:port/database`). Critical for table storage and querying.

@@ -54,9 +54,12 @@ class Orchestrator:
                 return response
             else:
                 logger.info("Delegating query to legacy ChatbotAgent")
-                response = self.chatbot_agent.answer_question(query, pdf_uuid)
-                logger.info("Successfully processed query through ChatbotAgent")
-                return response
+                response = self.chatbot_agent.answer_question(
+            query,
+                pdf_uuid=pdf_uuid
+            )
+            logger.info("Successfully processed query through ChatbotAgent")
+            return response
                 
         except Exception as e:
             logger.error(f"Error processing query: {e}", exc_info=True)

@@ -5,7 +5,7 @@
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/vijender883/HybridRAG
+git clone https://github.com/tharunkumar-engineer/HybridRAG
 cd HybridRAG
 ```
 
@@ -69,7 +69,7 @@ copy .env.template .env
 2.  **Get API Key**: After logging into the Pinecone console, navigate to the "API Keys" section and copy your API key (e.g., `xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx`).
 3.  **Create a New Index** in the Pinecone console:
     *   **Index Name**: Choose a descriptive name (e.g., `pdf-assistant-index`). This exact name will be used in your `.env` file.
-    *   **Dimensions**: Set to `768`. This is required for the `models/embedding-001` embedding model used by Gemini, which produces 768-dimensional vectors.
+    *   **Dimensions**: Set to `1024`. This is required for the `models/gemini-embedding-001` embedding model used by Gemini, which produces 1024-dimensional vectors.
     *   **Metric**: Select `cosine` for similarity search.
     *   **Cloud Provider & Region**: Choose according to your preference (e.g., `AWS`, `us-east-1`). These details will also be needed for your `.env` file.
     *   Click "Create Index".

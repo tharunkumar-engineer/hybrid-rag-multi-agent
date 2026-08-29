@@ -182,33 +182,29 @@ async def answer_question(request: QueryRequest, fastapi_request: Request):
 
 
 @router.post("/uploadpdf", response_model=UploadResponse)
-async def upload_pdf(file: UploadFile = File(...), fastapi_request: Request = None):
-    """
-    Upload and process a PDF file, storing text in Pinecone and tables in MySQL.
-    """
-    try:
-        logger.info("PDF upload endpoint called")
-        
-        # Import and use upload function
-        from ..utils.upload_pdf import process_pdf_upload
-        result = await process_pdf_upload(file)
-        logger.info(f"Successfully processed PDF UUID: {result.get('pdf_uuid')}")
-        logger.info(f"Successfully processed PDF: {result.get('filename', 'unknown')}")
-        return result
-        
-    except HTTPException as e:
-        raise e
-    except Exception as e:
-        logger.error(f"Unexpected error in upload endpoint: {e}", exc_info=True)
+async def upload_pdf(
+    file: UploadFile = File(None),
+    fastapi_request: Request = None
+):
+    """Upload and process a PDF file."""
+
+    logger.info("PDF upload endpoint called")
+
+    if file is None:
         raise HTTPException(
-            status_code=500,
+            status_code=400,
             detail={
                 "success": False,
-                "message": "An unexpected error occurred during PDF processing",
-                "error": str(e)
+                "message": "No file provided",
+                "error": "Missing file"
             }
         )
-    
+
+    # Import and use upload function
+    from ..utils.upload_pdf import process_pdf_upload
+
+    result = await process_pdf_upload(file)
+    return result
 @router.post("/clearalldata", response_model=ClearDataResponse)
 async def clear_all_data_endpoint(fastapi_request: Request):
     """

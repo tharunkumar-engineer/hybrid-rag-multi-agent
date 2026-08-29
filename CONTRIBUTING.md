@@ -28,5 +28,5 @@ First, fork the `HybridRAG` repository to your GitHub account.
 #### 2. Clone Your Fork
 
 ```bash
-git clone [https://github.com/YOUR_USERNAME/HybridRAG.git](https://github.com/YOUR_USERNAME/HybridRAG.git)
+git clone [https://github.com/tharunkumar-engineer/HybridRAG.git](https://github.com/tharunkumar-engineer/HybridRAG.git)
 cd HybridRAG

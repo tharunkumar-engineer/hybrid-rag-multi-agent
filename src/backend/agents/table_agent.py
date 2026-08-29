@@ -25,7 +25,7 @@ class TableAgent:
             schema_path (str, optional): Path to table_schema.json file
         """
         self.llm = ChatGoogleGenerativeAI(
-            model="gemini-1.5-flash",
+            model="gemini-3.6-flash",
             google_api_key=gemini_api_key,
             temperature=0.1  # Low temperature for precise SQL generation
         )

@@ -4,17 +4,18 @@
 import asyncio
 import os
 from dotenv import load_dotenv
-from agents.manager_agent import ManagerAgent
+from src.backend.agents.manager_agent import ManagerAgent
+
 
 load_dotenv()
 
-async def test_manager_agent():
+async def run_manager_agent_test():
     """Test the Manager Agent with different query types"""
     
     # Initialize ChatbotAgent first (if available)
     chatbot_agent = None
     try:
-        from agents.rag_agent import ChatbotAgent
+        from src.backend.agents.rag_agent import ChatbotAgent
         chatbot_agent = ChatbotAgent()
         print("✅ ChatbotAgent initialized successfully")
     except Exception as e:
@@ -81,7 +82,7 @@ async def test_manager_agent():
     print(f"Workflow Ready: {health.get('workflow_ready', False)}")
 
 if __name__ == "__main__":
-    asyncio.run(test_manager_agent())
+    asyncio.run(run_manager_agent_test())
 
 
 # Example FastAPI endpoint usage:

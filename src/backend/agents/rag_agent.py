@@ -9,7 +9,8 @@ import google.generativeai as genai
 from pinecone import Pinecone, ServerlessSpec
 from langchain_google_genai import GoogleGenerativeAIEmbeddings
 from langchain_pinecone import PineconeVectorStore
-from langchain.prompts import ChatPromptTemplate
+from langchain_core.prompts import ChatPromptTemplate
+
 
 from ..config import config  # Import config instance from the parent package
 from .base import BaseChatbotAgent  # Import the base agent class
@@ -60,7 +61,7 @@ class ChatbotAgent(BaseChatbotAgent):
                 spec = ServerlessSpec(cloud=self.pinecone_cloud, region=self.pinecone_region)
                 self.pc.create_index(
                     name=self.pinecone_index_name,
-                    dimension=768,  # Dimension for Gemini embedding model
+                    dimension=1024,  # Dimension for Gemini embedding model
                     metric="cosine",
                     spec=spec
                 )
@@ -88,7 +89,7 @@ class ChatbotAgent(BaseChatbotAgent):
         """Initialize Google embeddings for vector search."""
         try:
             self.embeddings = GoogleGenerativeAIEmbeddings(
-                model="models/embedding-001",
+                model="models/gemini-embedding-001",
                 google_api_key=self.gemini_api_key
             )
             

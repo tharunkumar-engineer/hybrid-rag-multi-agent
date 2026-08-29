@@ -165,5 +165,398 @@
     "created_at": "2025-09-03T15:10:11.458863",
     "status": "complete",
     "rows_stored": 100
+  },
+  "pdf_c9ccca21_table_1": {
+    "schema": {
+      "Match_ID": "string",
+      "Year": "string",
+      "Round": "string",
+      "Home_Team": "string",
+      "Away_Team": "string",
+      "Home_Score": "string",
+      "Away_Score": "string",
+      "Winner": "string"
+    },
+    "description": "Table: pdf_c9ccca21_table_1\n    Columns: Match_ID, Year, Round, Home_Team, Away_Team, Home_Score, Away_Score, Winner\n    Total Rows: 27\n    Purpose: Data table with 8 columns containing structured information.\n    Schema: {'Match_ID': 'string', 'Year': 'string', 'Round': 'string', 'Home_Team': 'string', 'Away_Team': 'string', 'Home_Score': 'string', 'Away_Score': 'string', 'Winner': 'string'}",
+    "pdf_uuid": "c9ccca21",
+    "created_at": "2026-08-27T06:18:28.092665",
+    "status": "complete",
+    "rows_stored": 27
+  },
+  "pdf_c9ccca21_table_2": {
+    "schema": {
+      "col_28": "string",
+      "col_1950": "string",
+      "Group_1": "string",
+      "Brazil": "string",
+      "Mexico": "string",
+      "col_4": "string",
+      "col_0": "string"
+    },
+    "description": "Table: pdf_c9ccca21_table_2\n    Columns: col_28, col_1950, Group_1, Brazil, Mexico, col_4, col_0\n    Total Rows: 28\n    Purpose: Data table with 7 columns containing structured information.\n    Schema: {'col_28': 'string', 'col_1950': 'string', 'Group_1': 'string', 'Brazil': 'string', 'Mexico': 'string', 'col_4': 'string', 'col_0': 'string'}",
+    "pdf_uuid": "c9ccca21",
+    "created_at": "2026-08-27T06:18:31.569197",
+    "status": "complete",
+    "rows_stored": 28
+  },
+  "pdf_c9ccca21_table_3": {
+    "schema": {
+      "col_57": "string",
+      "col_1958": "string",
+      "Group_3": "string",
+      "Sweden": "string",
+      "Mexico": "string",
+      "col_3": "string",
+      "col_0": "string"
+    },
+    "description": "Table: pdf_c9ccca21_table_3\n    Columns: col_57, col_1958, Group_3, Sweden, Mexico, col_3, col_0\n    Total Rows: 27\n    Purpose: Data table with 7 columns containing structured information.\n    Schema: {'col_57': 'string', 'col_1958': 'string', 'Group_3': 'string', 'Sweden': 'string', 'Mexico': 'string', 'col_3': 'string', 'col_0': 'string'}",
+    "pdf_uuid": "c9ccca21",
+    "created_at": "2026-08-27T06:18:34.568139",
+    "status": "complete",
+    "rows_stored": 27
+  },
+  "pdf_c9ccca21_table_4": {
+    "schema": {
+      "col_85": "string",
+      "col_1970": "string",
+      "Group_1": "string",
+      "Belgium": "string",
+      "El_Salvador": "string",
+      "col_3": "string",
+      "col_0": "string"
+    },
+    "description": "Table: pdf_c9ccca21_table_4\n    Columns: col_85, col_1970, Group_1, Belgium, El_Salvador, col_3, col_0\n    Total Rows: 15\n    Purpose: Data table with 7 columns containing structured information.\n    Schema: {'col_85': 'string', 'col_1970': 'string', 'Group_1': 'string', 'Belgium': 'string', 'El_Salvador': 'string', 'col_3': 'string', 'col_0': 'string'}",
+    "pdf_uuid": "c9ccca21",
+    "created_at": "2026-08-27T06:18:37.103816",
+    "status": "complete",
+    "rows_stored": 15
+  },
+  "pdf_b6ce5005_table_1": {
+    "schema": {
+      "Match_ID": "string",
+      "Year": "string",
+      "Round": "string",
+      "Home_Team": "string",
+      "Away_Team": "string",
+      "Home_Score": "string",
+      "Away_Score": "string",
+      "Winner": "string"
+    },
+    "description": "Table: pdf_b6ce5005_table_1\n    Columns: Match_ID, Year, Round, Home_Team, Away_Team, Home_Score, Away_Score, Winner\n    Total Rows: 27\n    Purpose: Data table with 8 columns containing structured information.\n    Schema: {'Match_ID': 'string', 'Year': 'string', 'Round': 'string', 'Home_Team': 'string', 'Away_Team': 'string', 'Home_Score': 'string', 'Away_Score': 'string', 'Winner': 'string'}",
+    "pdf_uuid": "b6ce5005",
+    "created_at": "2026-08-27T06:33:41.035777",
+    "status": "complete",
+    "rows_stored": 27
+  },
+  "pdf_b6ce5005_table_2": {
+    "schema": {
+      "col_28": "string",
+      "col_1950": "string",
+      "Group_1": "string",
+      "Brazil": "string",
+      "Mexico": "string",
+      "col_4": "string",
+      "col_0": "string"
+    },
+    "description": "Table: pdf_b6ce5005_table_2\n    Columns: col_28, col_1950, Group_1, Brazil, Mexico, col_4, col_0\n    Total Rows: 28\n    Purpose: Data table with 7 columns containing structured information.\n    Schema: {'col_28': 'string', 'col_1950': 'string', 'Group_1': 'string', 'Brazil': 'string', 'Mexico': 'string', 'col_4': 'string', 'col_0': 'string'}",
+    "pdf_uuid": "b6ce5005",
+    "created_at": "2026-08-27T06:33:46.716744",
+    "status": "complete",
+    "rows_stored": 28
+  },
+  "pdf_b6ce5005_table_3": {
+    "schema": {
+      "col_57": "string",
+      "col_1958": "string",
+      "Group_3": "string",
+      "Sweden": "string",
+      "Mexico": "string",
+      "col_3": "string",
+      "col_0": "string"
+    },
+    "description": "Table: pdf_b6ce5005_table_3\n    Columns: col_57, col_1958, Group_3, Sweden, Mexico, col_3, col_0\n    Total Rows: 27\n    Purpose: Data table with 7 columns containing structured information.\n    Schema: {'col_57': 'string', 'col_1958': 'string', 'Group_3': 'string', 'Sweden': 'string', 'Mexico': 'string', 'col_3': 'string', 'col_0': 'string'}",
+    "pdf_uuid": "b6ce5005",
+    "created_at": "2026-08-27T06:33:53.742261",
+    "status": "complete",
+    "rows_stored": 27
+  },
+  "pdf_b6ce5005_table_4": {
+    "schema": {
+      "col_85": "string",
+      "col_1970": "string",
+      "Group_1": "string",
+      "Belgium": "string",
+      "El_Salvador": "string",
+      "col_3": "string",
+      "col_0": "string"
+    },
+    "description": "Table: pdf_b6ce5005_table_4\n    Columns: col_85, col_1970, Group_1, Belgium, El_Salvador, col_3, col_0\n    Total Rows: 15\n    Purpose: Data table with 7 columns containing structured information.\n    Schema: {'col_85': 'string', 'col_1970': 'string', 'Group_1': 'string', 'Belgium': 'string', 'El_Salvador': 'string', 'col_3': 'string', 'col_0': 'string'}",
+    "pdf_uuid": "b6ce5005",
+    "created_at": "2026-08-27T06:33:58.774090",
+    "status": "complete",
+    "rows_stored": 15
+  },
+  "pdf_edcbbd7d_match_results": {
+    "schema": {
+      "match_id": "integer",
+      "year": "integer",
+      "round": "string",
+      "home_team": "string",
+      "away_team": "string",
+      "home_score": "integer",
+      "away_score": "integer",
+      "winner": "string"
+    },
+    "description": "### Table Description: `pdf_edcbbd7d_match_results`\n\n**Purpose:**  \nThis table stores historical international football (soccer) match results, primarily from historical FIFA World Cup tournaments (e.g., from 1930 to 1978). It records details about participating teams, match rounds, scores, and match outcomes.\n\n---\n\n### When to Use This Table\nUse this table when answering questions about:\n- Match results, scores, or winners for specific years or tournament rounds.\n- Performance and head-to-head records of specific national teams (as home or away teams).\n- Total goals scored by/against a team or in specific matches/years.\n- Identifying draws versus decisive wins.\n\n---\n\n### Column Definitions\n\n| Column Name | Data Type | Description & Usage Guidelines |\n| :--- | :--- | :--- |\n| **`match_id`** | `INT` | Primary key / Unique numeric identifier for each match. |\n| **`year`** | `INT` | The year the match took place (e.g., `1930`, `1978`). Use for filtering by tournament year. |\n| **`round`** | `VARCHAR` | The stage or phase of the tournament (e.g., `'Group 1'`, `'Group 2'`, `'Semi-final'`, `'Quarter-final'`). |\n| **`home_team`** | `VARCHAR` | Name of the team designated as the home team (e.g., `'Uruguay'`, `'Brazil'`). |\n| **`away_team`** | `VARCHAR` | Name of the team designated as the away team (e.g., `'Peru'`, `'Bolivia'`). |\n| **`home_score`**| `INT` | Number of goals scored by the home team. |\n| **`away_score`**| `INT` | Number of goals scored by the away team. |\n| **`winner`** | `VARCHAR` | The winning team's name, or `'Draw'` if the match ended in a tie. |\n\n---\n\n### Key Query Generation Guidance\n\n1. **Calculating Draws:**\n   - Filter using `winner = 'Draw'` or `home_score = away_score`.\n\n2. **Team Analytics (Home vs. Away):**\n   - A team may appear in either `home_team` or `away_team`. To find all matches for a specific team (e.g., France), use:  \n     `WHERE home_team = 'France' OR away_team = 'France'`\n   - Total goals scored by a team requires combining both columns:  \n     `CASE WHEN home_team = 'France' THEN home_score WHEN away_team = 'France' THEN away_score ELSE 0 END`\n\n3. **Total Goals in a Match:**\n   - Calculate total match goals using `home_score + away_score`.",
+    "pdf_uuid": "edcbbd7d",
+    "created_at": "2026-08-27T06:54:17.916242",
+    "status": "complete",
+    "rows_stored": 100
+  },
+  "pdf_2795ad9f_world_cup_matches": {
+    "schema": {
+      "match_id": "integer",
+      "year": "integer",
+      "round": "string",
+      "home_team": "string",
+      "away_team": "string",
+      "home_score": "integer",
+      "away_score": "integer",
+      "winner": "string"
+    },
+    "description": "### Table Description: `pdf_2795ad9f_world_cup_matches`\n\n**Purpose:**  \nContains historical match results for FIFA World Cup games (ranging from 1930 to 1978), detailing match rounds, participating teams, goals scored, and match outcomes.\n\n**When to Use:**  \nUse this table when queries ask for:\n- Historical FIFA World Cup match results, scores, or winners.\n- Performance statistics of specific countries in World Cup matches (e.g., total wins, goals scored).\n- Match details filtered by tournament year, round/stage (e.g., Group stage, Semi-final), or participating teams.\n\n---\n\n### Schema Overview\n\n| Column Name | Data Type | Description |\n| :--- | :--- | :--- |\n| `match_id` | INT | Unique identifier for each match. |\n| `year` | INT | The year the World Cup tournament took place (e.g., 1930, 1978). |\n| `round` | VARCHAR(255) | Tournament stage (e.g., `Group 1`, `Semi-final`, `Quarter-final`). |\n| `home_team` | VARCHAR(255) | Country name of the designated home team (e.g., `Uruguay`, `West Germany`). |\n| `away_team` | VARCHAR(255) | Country name of the designated away team (e.g., `Peru`, `Poland`). |\n| `home_score` | INT | Number of goals scored by the home team. |\n| `away_score` | INT | Number of goals scored by the away team. |\n| `winner` | VARCHAR(255) | Name of the winning team, or `'Draw'` if the match ended in a tie. |\n\n---\n\n### SQL Generation Tips & Guidelines\n\n1. **Identifying Team Matches:**  \n   To find all matches played by a specific country, check both `home_team` and `away_team`:\n   sql\n   WHERE home_team = 'Argentina' OR away_team = 'Argentina'\n   \n\n2. **Calculating Total Goals:**  \n   To get total goals in a match or by a team, sum `home_score` and `away_score` appropriately.\n\n3. **Handling Draws:**  \n   Tied matches are explicitly labeled as `'Draw'` in the `winner` column.\n\n4. **Filtering by Tournament/Stage:**  \n   Use `year` to restrict results to a specific World Cup edition and `round` to filter by match stage.",
+    "pdf_uuid": "2795ad9f",
+    "created_at": "2026-08-27T06:57:25.394426",
+    "status": "complete",
+    "rows_stored": 100
+  },
+  "pdf_b245ce62_match_results": {
+    "schema": {
+      "match_id": "integer",
+      "year": "integer",
+      "round": "string",
+      "home_team": "string",
+      "away_team": "string",
+      "home_score": "integer",
+      "away_score": "integer",
+      "winner": "string"
+    },
+    "description": "### Table Description: `pdf_b245ce62_match_results`\n\n**Purpose:**  \nThis table contains historical records of international football (soccer) tournament matches (such as World Cup games) from 1930 onwards. It provides detailed information on each match, including the year, round, competing teams, final scores, and the winning team.\n\n---\n\n### Column Guide\n\n| Column Name | Data Type | Description & Usage Notes |\n| :--- | :--- | :--- |\n| `match_id` | `INT` | Primary key / unique identifier for each match. |\n| `year` | `INT` | The year the match took place (e.g., `1930`, `1934`, `1978`). Use for time-based filtering or grouping. |\n| `round` | `VARCHAR` | The tournament stage/phase (e.g., `'Group 1'`, `'Round of 16'`, `'Quarter-final'`, `'Semi-final'`). |\n| `home_team` | `VARCHAR` | The name of the designated home team (e.g., `'Uruguay'`, `'Brazil'`). |\n| `away_team` | `VARCHAR` | The name of the designated away team (e.g., `'Peru'`, `'Bolivia'`). |\n| `home_score` | `INT` | Number of goals scored by the home team. |\n| `away_score` | `INT` | Number of goals scored by the away team. |\n| `winner` | `VARCHAR` | The outcome of the match. Contains the name of the winning team (e.g., `'Uruguay'`) or `'Draw'` if the match ended tied. |\n\n---\n\n### Query Generation Guidelines\n\n1. **Filtering by Team:**  \n   To find all matches played by a specific team regardless of venue, check both team columns:  \n   `WHERE home_team = 'TeamName' OR away_team = 'TeamName'`\n\n2. **Identifying Wins, Losses, and Draws:**\n   * **Wins:** `WHERE winner = 'TeamName'`\n   * **Draws:** `WHERE winner = 'Draw'`\n   * **Losses:** `WHERE (home_team = 'TeamName' OR away_team = 'TeamName') AND winner NOT IN ('TeamName', 'Draw')`\n\n3. **Calculating Total Goals:**  \n   To compute total goals in a match, sum `home_score + away_score`.\n\n4. **Common Use Cases:**\n   * Fetching match outcomes for a specific tournament year or round.\n   * Head-to-head statistics between two national teams.\n   * Aggregate statistics like total goals, total wins per team, or highest-scoring matches.",
+    "pdf_uuid": "b245ce62",
+    "created_at": "2026-08-27T06:59:00.038387",
+    "status": "complete",
+    "rows_stored": 100
+  },
+  "pdf_1c139d6a_world_cup_matches": {
+    "schema": {
+      "match_id": "integer",
+      "year": "integer",
+      "round": "string",
+      "home_team": "string",
+      "away_team": "string",
+      "home_score": "integer",
+      "away_score": "integer",
+      "winner": "string"
+    },
+    "description": "Table: pdf_1c139d6a_world_cup_matches\n    Columns: match_id, year, round, home_team, away_team, home_score, away_score, winner\n    Total Rows: 100\n    Purpose: Data table with 8 columns containing structured information.\n    Schema: {'match_id': 'integer', 'year': 'integer', 'round': 'string', 'home_team': 'string', 'away_team': 'string', 'home_score': 'integer', 'away_score': 'integer', 'winner': 'string'}",
+    "pdf_uuid": "1c139d6a",
+    "created_at": "2026-08-27T06:59:54.910321",
+    "status": "complete",
+    "rows_stored": 100
+  },
+  "pdf_65939cfb_table_1": {
+    "schema": {
+      "Match_ID": "string",
+      "Year": "string",
+      "Round": "string",
+      "Home_Team": "string",
+      "Away_Team": "string",
+      "Home_Score": "string",
+      "Away_Score": "string",
+      "Winner": "string"
+    },
+    "description": "Table: pdf_65939cfb_table_1\n    Columns: Match_ID, Year, Round, Home_Team, Away_Team, Home_Score, Away_Score, Winner\n    Total Rows: 27\n    Purpose: Data table with 8 columns containing structured information.\n    Schema: {'Match_ID': 'string', 'Year': 'string', 'Round': 'string', 'Home_Team': 'string', 'Away_Team': 'string', 'Home_Score': 'string', 'Away_Score': 'string', 'Winner': 'string'}",
+    "pdf_uuid": "65939cfb",
+    "created_at": "2026-08-27T07:03:36.385040",
+    "status": "complete",
+    "rows_stored": 27
+  },
+  "pdf_65939cfb_table_2": {
+    "schema": {
+      "col_28": "string",
+      "col_1950": "string",
+      "Group_1": "string",
+      "Brazil": "string",
+      "Mexico": "string",
+      "col_4": "string",
+      "col_0": "string"
+    },
+    "description": "Table: pdf_65939cfb_table_2\n    Columns: col_28, col_1950, Group_1, Brazil, Mexico, col_4, col_0\n    Total Rows: 28\n    Purpose: Data table with 7 columns containing structured information.\n    Schema: {'col_28': 'string', 'col_1950': 'string', 'Group_1': 'string', 'Brazil': 'string', 'Mexico': 'string', 'col_4': 'string', 'col_0': 'string'}",
+    "pdf_uuid": "65939cfb",
+    "created_at": "2026-08-27T07:03:41.072860",
+    "status": "complete",
+    "rows_stored": 28
+  },
+  "pdf_65939cfb_table_3": {
+    "schema": {
+      "col_57": "string",
+      "col_1958": "string",
+      "Group_3": "string",
+      "Sweden": "string",
+      "Mexico": "string",
+      "col_3": "string",
+      "col_0": "string"
+    },
+    "description": "Table: pdf_65939cfb_table_3\n    Columns: col_57, col_1958, Group_3, Sweden, Mexico, col_3, col_0\n    Total Rows: 27\n    Purpose: Data table with 7 columns containing structured information.\n    Schema: {'col_57': 'string', 'col_1958': 'string', 'Group_3': 'string', 'Sweden': 'string', 'Mexico': 'string', 'col_3': 'string', 'col_0': 'string'}",
+    "pdf_uuid": "65939cfb",
+    "created_at": "2026-08-27T07:03:43.820000",
+    "status": "complete",
+    "rows_stored": 27
+  },
+  "pdf_65939cfb_table_4": {
+    "schema": {
+      "col_85": "string",
+      "col_1970": "string",
+      "Group_1": "string",
+      "Belgium": "string",
+      "El_Salvador": "string",
+      "col_3": "string",
+      "col_0": "string"
+    },
+    "description": "Table: pdf_65939cfb_table_4\n    Columns: col_85, col_1970, Group_1, Belgium, El_Salvador, col_3, col_0\n    Total Rows: 15\n    Purpose: Data table with 7 columns containing structured information.\n    Schema: {'col_85': 'string', 'col_1970': 'string', 'Group_1': 'string', 'Belgium': 'string', 'El_Salvador': 'string', 'col_3': 'string', 'col_0': 'string'}",
+    "pdf_uuid": "65939cfb",
+    "created_at": "2026-08-27T07:03:46.789528",
+    "status": "complete",
+    "rows_stored": 15
+  },
+  "pdf_ea20a3dc_table_1": {
+    "schema": {
+      "Match_ID": "string",
+      "Year": "string",
+      "Round": "string",
+      "Home_Team": "string",
+      "Away_Team": "string",
+      "Home_Score": "string",
+      "Away_Score": "string",
+      "Winner": "string"
+    },
+    "description": "Table: pdf_ea20a3dc_table_1\n    Columns: Match_ID, Year, Round, Home_Team, Away_Team, Home_Score, Away_Score, Winner\n    Total Rows: 27\n    Purpose: Data table with 8 columns containing structured information.\n    Schema: {'Match_ID': 'string', 'Year': 'string', 'Round': 'string', 'Home_Team': 'string', 'Away_Team': 'string', 'Home_Score': 'string', 'Away_Score': 'string', 'Winner': 'string'}",
+    "pdf_uuid": "ea20a3dc",
+    "created_at": "2026-08-27T07:15:40.999688",
+    "status": "complete",
+    "rows_stored": 27
+  },
+  "pdf_ea20a3dc_table_2": {
+    "schema": {
+      "col_28": "string",
+      "col_1950": "string",
+      "Group_1": "string",
+      "Brazil": "string",
+      "Mexico": "string",
+      "col_4": "string",
+      "col_0": "string"
+    },
+    "description": "Table: pdf_ea20a3dc_table_2\n    Columns: col_28, col_1950, Group_1, Brazil, Mexico, col_4, col_0\n    Total Rows: 28\n    Purpose: Data table with 7 columns containing structured information.\n    Schema: {'col_28': 'string', 'col_1950': 'string', 'Group_1': 'string', 'Brazil': 'string', 'Mexico': 'string', 'col_4': 'string', 'col_0': 'string'}",
+    "pdf_uuid": "ea20a3dc",
+    "created_at": "2026-08-27T07:15:44.857824",
+    "status": "complete",
+    "rows_stored": 28
+  },
+  "pdf_ea20a3dc_table_3": {
+    "schema": {
+      "col_57": "string",
+      "col_1958": "string",
+      "Group_3": "string",
+      "Sweden": "string",
+      "Mexico": "string",
+      "col_3": "string",
+      "col_0": "string"
+    },
+    "description": "Table: pdf_ea20a3dc_table_3\n    Columns: col_57, col_1958, Group_3, Sweden, Mexico, col_3, col_0\n    Total Rows: 27\n    Purpose: Data table with 7 columns containing structured information.\n    Schema: {'col_57': 'string', 'col_1958': 'string', 'Group_3': 'string', 'Sweden': 'string', 'Mexico': 'string', 'col_3': 'string', 'col_0': 'string'}",
+    "pdf_uuid": "ea20a3dc",
+    "created_at": "2026-08-27T07:15:47.975754",
+    "status": "complete",
+    "rows_stored": 27
+  },
+  "pdf_ea20a3dc_table_4": {
+    "schema": {
+      "col_85": "string",
+      "col_1970": "string",
+      "Group_1": "string",
+      "Belgium": "string",
+      "El_Salvador": "string",
+      "col_3": "string",
+      "col_0": "string"
+    },
+    "description": "Table: pdf_ea20a3dc_table_4\n    Columns: col_85, col_1970, Group_1, Belgium, El_Salvador, col_3, col_0\n    Total Rows: 15\n    Purpose: Data table with 7 columns containing structured information.\n    Schema: {'col_85': 'string', 'col_1970': 'string', 'Group_1': 'string', 'Belgium': 'string', 'El_Salvador': 'string', 'col_3': 'string', 'col_0': 'string'}",
+    "pdf_uuid": "ea20a3dc",
+    "created_at": "2026-08-27T07:15:50.858794",
+    "status": "complete",
+    "rows_stored": 15
+  },
+  "pdf_71fed916_table_1": {
+    "schema": {
+      "Match_ID": "string",
+      "Year": "string",
+      "Round": "string",
+      "Home_Team": "string",
+      "Away_Team": "string",
+      "Home_Score": "string",
+      "Away_Score": "string",
+      "Winner": "string"
+    },
+    "description": "Table: pdf_71fed916_table_1\n    Columns: Match_ID, Year, Round, Home_Team, Away_Team, Home_Score, Away_Score, Winner\n    Total Rows: 27\n    Purpose: Data table with 8 columns containing structured information.\n    Schema: {'Match_ID': 'string', 'Year': 'string', 'Round': 'string', 'Home_Team': 'string', 'Away_Team': 'string', 'Home_Score': 'string', 'Away_Score': 'string', 'Winner': 'string'}",
+    "pdf_uuid": "71fed916",
+    "created_at": "2026-08-27T07:26:09.618872",
+    "status": "complete",
+    "rows_stored": 27
+  },
+  "pdf_71fed916_table_2": {
+    "schema": {
+      "col_28": "string",
+      "col_1950": "string",
+      "Group_1": "string",
+      "Brazil": "string",
+      "Mexico": "string",
+      "col_4": "string",
+      "col_0": "string"
+    },
+    "description": "Table: pdf_71fed916_table_2\n    Columns: col_28, col_1950, Group_1, Brazil, Mexico, col_4, col_0\n    Total Rows: 28\n    Purpose: Data table with 7 columns containing structured information.\n    Schema: {'col_28': 'string', 'col_1950': 'string', 'Group_1': 'string', 'Brazil': 'string', 'Mexico': 'string', 'col_4': 'string', 'col_0': 'string'}",
+    "pdf_uuid": "71fed916",
+    "created_at": "2026-08-27T07:26:13.257072",
+    "status": "complete",
+    "rows_stored": 28
+  },
+  "pdf_71fed916_table_3": {
+    "schema": {
+      "col_57": "string",
+      "col_1958": "string",
+      "Group_3": "string",
+      "Sweden": "string",
+      "Mexico": "string",
+      "col_3": "string",
+      "col_0": "string"
+    },
+    "description": "Table: pdf_71fed916_table_3\n    Columns: col_57, col_1958, Group_3, Sweden, Mexico, col_3, col_0\n    Total Rows: 27\n    Purpose: Data table with 7 columns containing structured information.\n    Schema: {'col_57': 'string', 'col_1958': 'string', 'Group_3': 'string', 'Sweden': 'string', 'Mexico': 'string', 'col_3': 'string', 'col_0': 'string'}",
+    "pdf_uuid": "71fed916",
+    "created_at": "2026-08-27T07:26:18.834753",
+    "status": "complete",
+    "rows_stored": 27
+  },
+  "pdf_71fed916_table_4": {
+    "schema": {
+      "col_85": "string",
+      "col_1970": "string",
+      "Group_1": "string",
+      "Belgium": "string",
+      "El_Salvador": "string",
+      "col_3": "string",
+      "col_0": "string"
+    },
+    "description": "Table: pdf_71fed916_table_4\n    Columns: col_85, col_1970, Group_1, Belgium, El_Salvador, col_3, col_0\n    Total Rows: 15\n    Purpose: Data table with 7 columns containing structured information.\n    Schema: {'col_85': 'string', 'col_1970': 'string', 'Group_1': 'string', 'Belgium': 'string', 'El_Salvador': 'string', 'col_3': 'string', 'col_0': 'string'}",
+    "pdf_uuid": "71fed916",
+    "created_at": "2026-08-27T07:26:22.498902",
+    "status": "complete",
+    "rows_stored": 15
   }
 }
